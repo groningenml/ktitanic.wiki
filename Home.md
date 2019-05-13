@@ -1,6 +1,5 @@
 # Kaggle Team
 GroningenML
-> to do: add Clemens to the team
 
 # Dataset
 https://www.kaggle.com/c/titanic/data
