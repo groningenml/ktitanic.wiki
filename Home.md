@@ -3,8 +3,8 @@ GroningenML
 
 # Dataset
 https://www.kaggle.com/c/titanic/data
-training set (train.csv): PassengerId 1-891
-test set (test.csv): PassengerId 892-1309 (418 in total)
+- training set (train.csv): PassengerId 1-891
+- test set (test.csv): PassengerId 892-1309 (418 in total)
 
 # Target
 Optimal prediction for survival (accuracy)
