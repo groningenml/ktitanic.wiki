@@ -22,6 +22,6 @@ Classification problem (binary): target variable: Survival
 * Ticket: Ticket number: numbers / letters and numbers (check combinations and relevance); there are 681 unique ticket numbers on a total of 891 tickets; persons with the same ticket number are related
 * Fare: Passenger fare
 * Cabin: Cabin number; categorical: 687 are NaNs (training set); 147 cabins
-* Embarked: Port of Embarkation; categorical (C = Cherbourg, Q = Queenstown, S = Southampton)
+* Embarked: Port of Embarkation; categorical (C = Cherbourg, Q = Queenstown, S = Southampton); 2 persons (couple) did not embark (NaN - survived)
 
 
